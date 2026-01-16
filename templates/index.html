@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> Flask ML APP</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+        <h1>Students result prediction</h1>
+    <form action="/predict" method="post">
+        <input type="number" name="feature" placeholder="Enter the study hours" required>
+        <button type="submit">predict</button>
+    </form>
+    {% if prediction_text %}
+    <h2>{{prediction_text}}</h2>
+    {% endif %}
+
+
+    
+</div>
+</body>
+</html>
